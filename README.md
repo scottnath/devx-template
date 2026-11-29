@@ -1,6 +1,6 @@
 # devx-template
 
-Node 24 Astro + Storybook starter using [`@scottnath/devx`](https://github.com/scottnath/devx) for shared tooling.
+Node 26 Astro + Storybook starter using [`@scottnath/devx`](https://github.com/scottnath/devx) for shared tooling.
 
 Use this repository as a [GitHub template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository) to bootstrap new Astro sites with Storybook, semantic-release, and GitHub Actions.
 

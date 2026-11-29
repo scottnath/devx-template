@@ -1,0 +1,25 @@
+name: Dependency update
+
+# Daily dependency update. All logic is shared from @scottnath/devx — this file
+# only sets the schedule and calls the reusable workflow.
+# https://github.com/scottnath/devx/blob/main/docs/dependency-updates.md
+
+on:
+  schedule:
+    - cron: '17 9 * * *' # 09:17 UTC daily
+  workflow_dispatch:
+
+concurrency:
+  group: deps-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    permissions:
+      contents: write
+      pull-requests: write
+      packages: read
+      actions: write
+    uses: scottnath/devx/.github/workflows/deps-update.reusable.yml@main
+    with:
+      downstream-workflows: 'ci.yml'
