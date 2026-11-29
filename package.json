@@ -10,14 +10,15 @@
     "typecheck": "astro check",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
+    "verify": "npm run typecheck && npm run build && npm run build-storybook",
     "sync:atproto": "snath-devx atproto sync",
     "sync:atproto:dry-run": "snath-devx atproto sync --dry-run"
   },
   "devDependencies": {
-    "@scottnath/devx": "^1.2.2",
+    "@scottnath/devx": "^2.0.0",
     "typescript": "^6.0.3"
   },
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=26.0.0"
   }
 }

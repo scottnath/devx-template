@@ -3,7 +3,7 @@
  */
 export const seoConfig = {
   baseURL: 'https://scottnath.github.io/devx-template',
-  description: 'Node 24 Astro + Storybook starter using @scottnath/devx.',
+  description: 'Node 26 Astro + Storybook starter using @scottnath/devx.',
   type: 'website' as const,
   image: {
     url: '/favicon.svg',
