@@ -15,8 +15,8 @@
     "sync:atproto:dry-run": "snath-devx atproto sync --dry-run"
   },
   "devDependencies": {
-    "@scottnath/devx": "^2.0.0",
-    "@types/node": "^20.19.43",
+    "@scottnath/devx": "^2.3.0",
+    "@types/node": "^26.6.12",
     "typescript": "^6.0.3"
   },
   "engines": {
